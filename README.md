@@ -6,9 +6,11 @@ Accepted at **IEEE SoutheastCon 2027**
 
 A small quadrotor flies to a commanded position through an unknown, cluttered room. Its only obstacle sensor is one forward RGB camera: no stereo, no depth camera, no LiDAR and no map.
 
-![Demo flight](media/demo.gif)
+![A simulated flight through a cluttered room](media/demo.gif)
 
-**[Watch the full demo video (MP4)](media/demo.mp4)**. All flights are in simulation and play in real time. The clips are selected successful flights; the success rate over all evaluation flights is in [Results](#results).
+**[Watch the full demo video (MP4)](media/demo.mp4)**. It introduces our lab quadrotor, the target platform of this work, and then shows 16 flights in a simulated version of our flight lab.
+
+**What you are seeing.** All flights are in simulation and play in real time. They are selected successful flights in lab-style rooms, separate from the 300 evaluation flights in [Results](#results). The simulated physics is that of a smaller, 27 g standard quadrotor. The drone, net, truss and tags in the main view are drawn for display; the onboard view is the simulator image that the method uses.
 
 ## How it works
 
@@ -32,7 +34,7 @@ flowchart LR
 
 ## Results
 
-Cluttered 6 m × 4 m simulated rooms with random obstacles, lighting, textures and start heading. Each method was flown 300 times: 100 flights for each of the room seeds 101, 202 and 303.
+Cluttered 6 m × 4 m simulated rooms with random obstacles, lighting, textures, and start and goal positions. Each method was flown 300 times: 100 flights for each of the room seeds 101, 202 and 303. "Reached" means within 0.28 m of the goal.
 
 | Method | Reached the goal | Reached it with no contact |
 |---|---:|---:|
