@@ -10,7 +10,7 @@ A small quadrotor flies to a commanded position through an unknown, cluttered ro
 
 **[Watch the full demo video (MP4)](media/demo.mp4)**. It introduces our lab quadrotor, the target platform of this work, and then shows 16 flights in a simulated version of our flight lab.
 
-**What you are seeing.** All flights are in simulation and play in real time. They are selected successful flights in lab-style rooms, separate from the 300 evaluation flights in [Results](#results). The simulated physics is that of a smaller, 27 g standard quadrotor. The drone, net, truss and tags in the main view are drawn for display; the onboard view is the simulator image that the method uses.
+**What you are seeing.** All flights are in simulation and play in real time. They are selected successful flights in lab-style rooms, separate from the 300 evaluation flights in [Results](#results). The simulated physics is that of a smaller, 27 g standard quadrotor. The drone, net, truss and tags in the main view are drawn for display; the onboard view is the simulator image that the method uses, with the goal ring drawn on top. The main view looks the same way as the onboard camera, and the blue wedge marks what that camera sees. The drone can fly sideways, so it does not always move toward what its camera sees; near the end the goal can leave the camera view, but its position is given. As trained, the policy goes round obstacles on the left in every flight shown here. Half of the flights are marked "swapped": there, the same trained policy runs with left and right swapped in its inputs and commands, so it goes round on the right. The 300 evaluation flights use the policy as trained, without swapping.
 
 ## How it works
 
